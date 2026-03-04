@@ -8,7 +8,7 @@ Cf. <a href="https://github.com/vqmod/vqmod/wiki/Examples" target="_blank">https
 <p><em>Script with "trueButAppliedOnFullFile"</em></p>
 <pre>
 &lt;file name="system/library/log.php">
-	&lt;operation error="log" info="Easy grabable character at the beginning of each msg in order to help regex construction inside the log contenu">
+	&lt;operation error="log" info="Easy grabable character • at the beginning of each msg in order to help regex construction inside the log contenu">
 		&lt;search regex="trueButAppliedOnFullFile">&lt;![CDATA[
 			~public\s+function\s+write\s*\(\$message\)\s*\{(?:[^{}]|(?R))*\}~s
 ]]>&lt;/search>
