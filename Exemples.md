@@ -1,5 +1,11 @@
-<p>#Example of use</p>
-<p><em>Script</em></p>
+<p>#Examples of use</p>
+
+[snip]
+Cf. <a href="https://github.com/vqmod/vqmod/wiki/Examples" target="_blank">https://github.com/vqmod/vqmod/wiki/Examples</a>
+[/snip]
+
+<br><br><br>
+<p><em>Script with "trueButAppliedOnFullFile"</em></p>
 <pre>
 &lt;file name="system/library/log.php">
 	&lt;operation error="log" info="Easy grabable character at the beginning of each msg in order to help regex construction inside the log contenu">
