@@ -15,7 +15,12 @@
 &lt;/file>
 </pre>
 
-The following three lines…:
-<span style="background-color: dark-grey; color: yellow;">public function write($message) {<br>
-	fwrite($this->handle, '•' . date('Y-m-d G:i:s') . ' - ' . print_r($message, true) . "\n");<br>
-}</span>…watch together with the regex and are replaced together.
+<br><br><br>
+<p><em>Explanation</em></p>
+Above, the following three lines…:<br>
+<pre>
+public function write($message) {
+	fwrite($this->handle, '•' . date('Y-m-d G:i:s') . ' - ' . print_r($message, true) . "\n");
+}
+</pre>
+…match together with the regex and are replaced together.
