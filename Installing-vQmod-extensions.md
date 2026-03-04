@@ -1,3 +1,3 @@
-* place the files with *.xml extension (generally, they are packaged inside *.vqmod.zip file), containing the changes &lt;operation> made using &lt;search> and replace or &lt;add> before..after the serached neddle, in the directory named */opencart/vqmod/xml on the "*nix" computers (or *\opencart\vqmod\xml on "MS-Windows" computers).
+* place the files with *.xml extension (generally, they are packaged inside a *.vqmod.zip file), *.xml files containing the descriptions of changes through tag &lt;operation> made using tag &lt;search> and replace or tag &lt;add> with the correct value [before..after] of the searched needle, in the directory named */opencart/vqmod/xml on the "*nix" computers (or *\opencart\vqmod\xml on "MS-Windows" computers).
 * vQmod's patches are applied from the oldest file towards the most recent.
 * to force a refresh of all vqmod files, simply delete the /vqmod/mods.cache file.
